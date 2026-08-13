@@ -1,3 +1,4 @@
+# this is obselete code
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 
